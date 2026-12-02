@@ -1,35 +1,57 @@
 # Data Foundations
 
-This section covers the Python libraries and techniques used for numerical computing, data manipulation, and data visualization as part of my AI/ML engineering learning journey.
+This section documents my learning and practice with Python libraries used for numerical computing, data manipulation, analysis and visualization as part of my AI/ML engineering journey.
 
 ## Topics and Progress
 
-* [x] **NumPy** — Completed the introductory lecture and initial practice exercises.
-* [ ] **Pandas** — Data manipulation and analysis.
-* [ ] **Matplotlib** — Data visualization.
-* [ ] **Seaborn** — Statistical data visualization.
+- [x] **NumPy** — Introductory concepts and independent practice.
+- [x] **Pandas** — Core data manipulation and analysis concepts, with extensive hands-on practice.
+- [ ] **Matplotlib** — Data visualization.
+- [ ] **Seaborn** — Statistical data visualization.
 
 ## NumPy
 
-Completed the introductory lecture and practised the following concepts independently.
+Completed introductory lectures and independent practice covering:
+
+- Creating NumPy arrays
+- Array attributes: `ndim`, `shape` and `dtype`
+- Generating sequences using `np.arange()`
+- Element-wise arithmetic operations
+- Array indexing and slicing
+- Reshaping arrays
+- Basic statistical operations: mean, maximum, minimum and sum
 
 ### Notebooks
 
-* [NumPy Array Basics](01_NumPy/numpy_array_basics.ipynb) — Instructor's lecture examples.
-* [NumPy Practice](01_NumPy/numpy_practice.ipynb) — Independent practice exercises.
+- [NumPy Array Basics](01_NumPy/numpy_array_basics.ipynb)
+- [NumPy Practice](01_NumPy/numpy_practice.ipynb)
 
-### Concepts Practised
+## Pandas
 
-* Creating NumPy arrays
-* Array attributes: `ndim`, `shape`, and `dtype`
-* Generating sequences using `np.arange()`
-* Element-wise arithmetic operations
-* Array indexing and slicing
-* Reshaping arrays
-* Basic statistical operations: mean, maximum, minimum, and sum
+Completed extensive hands-on practice covering DataFrame operations, data manipulation and analysis.
+
+### Topics Practised
+
+- DataFrame and Series fundamentals
+- Data inspection and selection
+- Boolean filtering and conditional operations
+- Sorting and column manipulation
+- Missing-value detection and handling
+- Duplicate detection and removal
+- Indexing with `loc` and `iloc`
+- Advanced filtering using `isin()` and `query()`
+- GroupBy operations and aggregation
+- Frequency analysis using `value_counts()`
+- DataFrame concatenation and merging
+- Pivot tables and data reshaping
+- Datetime conversion, extraction and operations
+
+### Practice Notebooks
+
+The [`Practice`](02_Pandas/Practice/) directory contains independent exercises and topic-wise notebooks documenting my Pandas practice.
 
 ## Learning Approach
 
-For each topic, I will focus on understanding the underlying concepts, writing code independently, practising with exercises, and applying the techniques to real datasets.
+I focus on understanding concepts, writing code independently, solving practical exercises and applying techniques to datasets.
 
-**Primary learning resource:** Krish Naik Sir's Data Science course.
+**Primary learning resource:** Krish Naik's Data Science course.
