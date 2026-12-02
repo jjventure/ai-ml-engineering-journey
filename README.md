@@ -29,9 +29,12 @@ Build a strong foundation in Python, data analysis, mathematics, machine learnin
 
 **Phase 2 — Data Foundations**
 
-Starting with NumPy, followed by Pandas and data visualization.
+- NumPy: Introductory concepts and independent practice completed.
+- Pandas: Extensive hands-on practice covering data manipulation, analysis, aggregation, merging, reshaping and datetime operations.
+- Matplotlib: Pending revision and practice.
+- Seaborn: Yet to be covered.
 
-**Primary learning resource:** Krish Naik Sir's Data Science course.
+**Primary learning resource:** Krish Naik's Data Science course.
 
 ## Progress
 
