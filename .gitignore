@@ -34,3 +34,6 @@ desktop.ini
 
 # Large Kaggle dataset
 /02. Data Foundations/02_Pandas/Amazon Sale Report.csv
+
+# Generated Pandas practice outputs
+/02. Data Foundations/02_Pandas/Practice/outputs/
